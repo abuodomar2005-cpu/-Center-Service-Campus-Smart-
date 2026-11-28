@@ -1,8 +1,8 @@
 public class Deque<T>{
-    private class Node<T>{
+    public static class Node<T>{
         T data;
-        Node next;
-        Node prev;
+        Node <T>next;
+        Node <T>prev;
 
 
      public Node(T data){
@@ -68,7 +68,7 @@ public class Deque<T>{
         }
         size--;
         System.out.println("Removal was successful.");
-        return (T) localV.data;
+        return localV.data;
     }
 
 
@@ -90,7 +90,7 @@ public class Deque<T>{
         }
         size--;
         System.out.println("Removal was successful.");
-        return (T) localV.data;
+        return localV.data;
     }
 
 
@@ -121,7 +121,7 @@ public T peekFirst(){
           System.out.println("The queue is empty.");
           return null;
       }
-      return (T) front.data;
+      return  front.data;
 
 }
 
@@ -132,7 +132,7 @@ public T peekFirst(){
             System.out.println("The queue is empty.");
             return null;
         }
-        return (T) rear.data;
+        return  rear.data;
 
     }
 
