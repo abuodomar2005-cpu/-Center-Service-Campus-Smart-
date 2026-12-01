@@ -66,7 +66,7 @@ public T removLast(){
         System.out.println("There are no items.");
         return null;
     }
-    T localO=arr[front];
+    T localO=arr[rear];
     arr[rear]=null;
     rear--;
     return (T)localO;
@@ -100,17 +100,6 @@ public void displayAllItems(){
 }
     //إرجاع عدد العناصر في الطابور
 public int getSize(){return rear+1;}
-
-
-
-
-
-//    if(isEmpty()){
-//        System.out.println("There are no items to dequeue.");
-//        return null ;
-//    }
-
-
 
 
 }
